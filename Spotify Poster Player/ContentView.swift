@@ -1,24 +1,23 @@
-//
-//  ContentView.swift
-//  Spotify Poster Player
-//
-//  Created by Jamil Dellawar on 2/1/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    @Environment(AppState.self) private var appState
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Group {
+            if appState.authService.isAuthenticated {
+                HomeView()
+                    .transition(.move(edge: .trailing).combined(with: .opacity))
+            } else {
+                AuthView()
+                    .transition(.move(edge: .leading).combined(with: .opacity))
+            }
         }
-        .padding()
+        .animation(.easeInOut(duration: 0.35), value: appState.authService.isAuthenticated)
     }
 }
 
 #Preview {
     ContentView()
+        .environment(AppState())
 }

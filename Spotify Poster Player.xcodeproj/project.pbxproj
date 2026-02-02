@@ -11,7 +11,62 @@
 		902F4DB82F2FBB5200860773 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902F4DB72F2FBB5200860773 /* ContentView.swift */; };
 		902F4DBA2F2FBB5400860773 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 902F4DB92F2FBB5400860773 /* Assets.xcassets */; };
 		902F4DBD2F2FBB5400860773 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 902F4DBC2F2FBB5400860773 /* Preview Assets.xcassets */; };
+		A10001012F2FC20000000001 /* SpotifyConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001002F2FC20000000001 /* SpotifyConstants.swift */; };
+		A10001032F2FC20000000002 /* NFCPayloadParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001022F2FC20000000002 /* NFCPayloadParser.swift */; };
+		A10001052F2FC20000000003 /* URLSchemeParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001042F2FC20000000003 /* URLSchemeParser.swift */; };
+		A10001072F2FC20000000004 /* PKCEHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001062F2FC20000000004 /* PKCEHelper.swift */; };
+		A10001092F2FC20000000005 /* SpotifyToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001082F2FC20000000005 /* SpotifyToken.swift */; };
+		A10001112F2FC20000000006 /* PlayerDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001102F2FC20000000006 /* PlayerDevice.swift */; };
+		A10001132F2FC20000000007 /* AlbumInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001122F2FC20000000007 /* AlbumInfo.swift */; };
+		A10001152F2FC20000000008 /* TagMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001142F2FC20000000008 /* TagMapping.swift */; };
+		A10001172F2FC20000000009 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001162F2FC20000000009 /* KeychainService.swift */; };
+		A10001192F2FC2000000000A /* SpotifyAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001182F2FC2000000000A /* SpotifyAuthService.swift */; };
+		A10001212F2FC2000000000B /* TagAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001202F2FC2000000000B /* TagAPIService.swift */; };
+		A10001232F2FC2000000000C /* SpotifyPlaybackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001222F2FC2000000000C /* SpotifyPlaybackService.swift */; };
+		A10001252F2FC2000000000D /* NFCService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001242F2FC2000000000D /* NFCService.swift */; };
+		A10001272F2FC2000000000E /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001262F2FC2000000000E /* AppState.swift */; };
+		A10001292F2FC2000000000F /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001282F2FC2000000000F /* AuthView.swift */; };
+		A10001312F2FC20000000010 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001302F2FC20000000010 /* HomeView.swift */; };
+		A10001332F2FC20000000011 /* SetupTagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001322F2FC20000000011 /* SetupTagView.swift */; };
+		A10001352F2FC20000000012 /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001342F2FC20000000012 /* NowPlayingView.swift */; };
+		A10001372F2FC20000000013 /* DevicePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001362F2FC20000000013 /* DevicePickerView.swift */; };
+		A10001392F2FC20000000014 /* TagDiagnosticResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001382F2FC20000000014 /* TagDiagnosticResult.swift */; };
+		A10001412F2FC20000000015 /* TagDiagnosticView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001402F2FC20000000015 /* TagDiagnosticView.swift */; };
+		A10001432F2FC20000000017 /* NowPlayingInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001422F2FC20000000016 /* NowPlayingInfo.swift */; };
+		A10001452F2FC20000000050 /* TagCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001442F2FC20000000050 /* TagCacheService.swift */; };
+		A10001472F2FC20000000051 /* PlaylistInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001462F2FC20000000051 /* PlaylistInfo.swift */; };
+		A10001492F2FC20000000052 /* TagManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001482F2FC20000000052 /* TagManagementView.swift */; };
+		A10002012F2FC20000000020 /* NFCPayloadParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002002F2FC20000000020 /* NFCPayloadParserTests.swift */; };
+		A10002032F2FC20000000021 /* URLSchemeParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002022F2FC20000000021 /* URLSchemeParserTests.swift */; };
+		A10002312F2FC20000000036 /* KeychainServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002302F2FC20000000035 /* KeychainServiceTests.swift */; };
+		A10002332F2FC20000000038 /* SpotifyAuthServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002322F2FC20000000037 /* SpotifyAuthServiceTests.swift */; };
+		A10002352F2FC2000000003A /* TagAPIServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002342F2FC20000000039 /* TagAPIServiceTests.swift */; };
+		C10001012F31000000000001 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10001002F31000000000001 /* Secrets.swift */; };
+		C10001032F31000000000002 /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = C10001022F31000000000002 /* Secrets.plist */; };
+		B10001012F30000000000001 /* ScanWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001002F30000000000001 /* ScanWidgetBundle.swift */; };
+		B10001032F30000000000002 /* ScanWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001022F30000000000002 /* ScanWidget.swift */; };
+		B10001052F30000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10001042F30000000000003 /* Assets.xcassets */; };
+		B10001072F30000000000004 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10001062F30000000000004 /* WidgetKit.framework */; };
+		B10001092F30000000000005 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10001082F30000000000005 /* SwiftUI.framework */; };
+		B10001112F30000000000006 /* ScanWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B10001102F30000000000006 /* ScanWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10002112F2FC20000000030 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 902F4DAA2F2FBB5200860773 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 902F4DB12F2FBB5200860773;
+			remoteInfo = "Spotify Poster Player";
+		};
+		B10002112F30000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 902F4DAA2F2FBB5200860773 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B10002002F30000000000020;
+			remoteInfo = ScanWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		902F4DB22F2FBB5200860773 /* Spotify Poster Player.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Spotify Poster Player.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -19,6 +74,48 @@
 		902F4DB72F2FBB5200860773 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		902F4DB92F2FBB5400860773 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		902F4DBC2F2FBB5400860773 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		902F4DC32F2FC12700860773 /* Spotify Poster Player.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Spotify Poster Player.entitlements"; sourceTree = "<group>"; };
+		A10000FF2F2FC20000000000 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10001002F2FC20000000001 /* SpotifyConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyConstants.swift; sourceTree = "<group>"; };
+		A10001022F2FC20000000002 /* NFCPayloadParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCPayloadParser.swift; sourceTree = "<group>"; };
+		A10001042F2FC20000000003 /* URLSchemeParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSchemeParser.swift; sourceTree = "<group>"; };
+		A10001062F2FC20000000004 /* PKCEHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PKCEHelper.swift; sourceTree = "<group>"; };
+		A10001082F2FC20000000005 /* SpotifyToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyToken.swift; sourceTree = "<group>"; };
+		A10001102F2FC20000000006 /* PlayerDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDevice.swift; sourceTree = "<group>"; };
+		A10001122F2FC20000000007 /* AlbumInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumInfo.swift; sourceTree = "<group>"; };
+		A10001142F2FC20000000008 /* TagMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagMapping.swift; sourceTree = "<group>"; };
+		A10001162F2FC20000000009 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		A10001182F2FC2000000000A /* SpotifyAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyAuthService.swift; sourceTree = "<group>"; };
+		A10001202F2FC2000000000B /* TagAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagAPIService.swift; sourceTree = "<group>"; };
+		A10001222F2FC2000000000C /* SpotifyPlaybackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyPlaybackService.swift; sourceTree = "<group>"; };
+		A10001242F2FC2000000000D /* NFCService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCService.swift; sourceTree = "<group>"; };
+		A10001262F2FC2000000000E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A10001282F2FC2000000000F /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		A10001302F2FC20000000010 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A10001322F2FC20000000011 /* SetupTagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupTagView.swift; sourceTree = "<group>"; };
+		A10001342F2FC20000000012 /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		A10001362F2FC20000000013 /* DevicePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePickerView.swift; sourceTree = "<group>"; };
+		A10001382F2FC20000000014 /* TagDiagnosticResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagDiagnosticResult.swift; sourceTree = "<group>"; };
+		A10001402F2FC20000000015 /* TagDiagnosticView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagDiagnosticView.swift; sourceTree = "<group>"; };
+		A10001422F2FC20000000016 /* NowPlayingInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingInfo.swift; sourceTree = "<group>"; };
+		A10001442F2FC20000000050 /* TagCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagCacheService.swift; sourceTree = "<group>"; };
+		A10001462F2FC20000000051 /* PlaylistInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistInfo.swift; sourceTree = "<group>"; };
+		A10001482F2FC20000000052 /* TagManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagManagementView.swift; sourceTree = "<group>"; };
+		A10002002F2FC20000000020 /* NFCPayloadParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCPayloadParserTests.swift; sourceTree = "<group>"; };
+		A10002022F2FC20000000021 /* URLSchemeParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSchemeParserTests.swift; sourceTree = "<group>"; };
+		A10002102F2FC20000000029 /* Spotify Poster PlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Spotify Poster PlayerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10002302F2FC20000000035 /* KeychainServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainServiceTests.swift; sourceTree = "<group>"; };
+		A10002322F2FC20000000037 /* SpotifyAuthServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyAuthServiceTests.swift; sourceTree = "<group>"; };
+		A10002342F2FC20000000039 /* TagAPIServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagAPIServiceTests.swift; sourceTree = "<group>"; };
+		C10001002F31000000000001 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		C10001022F31000000000002 /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.plist; sourceTree = "<group>"; };
+		C10001042F31000000000003 /* Secrets.example.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.example.plist; sourceTree = "<group>"; };
+		B10001002F30000000000001 /* ScanWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanWidgetBundle.swift; sourceTree = "<group>"; };
+		B10001022F30000000000002 /* ScanWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanWidget.swift; sourceTree = "<group>"; };
+		B10001042F30000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10001062F30000000000004 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B10001082F30000000000005 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B10001102F30000000000006 /* ScanWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScanWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -29,6 +126,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A10002082F2FC20000000025 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10003012F30000000000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10001092F30000000000005 /* SwiftUI.framework in Frameworks */,
+				B10001072F30000000000004 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -36,6 +149,9 @@
 			isa = PBXGroup;
 			children = (
 				902F4DB42F2FBB5200860773 /* Spotify Poster Player */,
+				B10003002F30000000000040 /* ScanWidget */,
+				A10002042F2FC20000000022 /* Spotify Poster PlayerTests */,
+				B10003032F30000000000043 /* Frameworks */,
 				902F4DB32F2FBB5200860773 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -44,6 +160,8 @@
 			isa = PBXGroup;
 			children = (
 				902F4DB22F2FBB5200860773 /* Spotify Poster Player.app */,
+				A10002102F2FC20000000029 /* Spotify Poster PlayerTests.xctest */,
+				B10001102F30000000000006 /* ScanWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -51,8 +169,17 @@
 		902F4DB42F2FBB5200860773 /* Spotify Poster Player */ = {
 			isa = PBXGroup;
 			children = (
+				902F4DC32F2FC12700860773 /* Spotify Poster Player.entitlements */,
+				A10000FF2F2FC20000000000 /* Info.plist */,
+				C10001022F31000000000002 /* Secrets.plist */,
+				C10001042F31000000000003 /* Secrets.example.plist */,
 				902F4DB52F2FBB5200860773 /* Spotify_Poster_PlayerApp.swift */,
 				902F4DB72F2FBB5200860773 /* ContentView.swift */,
+				A10003002F2FC20000000040 /* Models */,
+				A10003012F2FC20000000041 /* Services */,
+				A10003022F2FC20000000042 /* Utilities */,
+				A10003032F2FC20000000043 /* Views */,
+				A10003042F2FC20000000044 /* State */,
 				902F4DB92F2FBB5400860773 /* Assets.xcassets */,
 				902F4DBB2F2FBB5400860773 /* Preview Content */,
 			);
@@ -67,6 +194,98 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
+		A10003002F2FC20000000040 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10001082F2FC20000000005 /* SpotifyToken.swift */,
+				A10001102F2FC20000000006 /* PlayerDevice.swift */,
+				A10001122F2FC20000000007 /* AlbumInfo.swift */,
+				A10001462F2FC20000000051 /* PlaylistInfo.swift */,
+				A10001142F2FC20000000008 /* TagMapping.swift */,
+				A10001382F2FC20000000014 /* TagDiagnosticResult.swift */,
+				A10001422F2FC20000000016 /* NowPlayingInfo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10003012F2FC20000000041 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10001162F2FC20000000009 /* KeychainService.swift */,
+				A10001182F2FC2000000000A /* SpotifyAuthService.swift */,
+				A10001202F2FC2000000000B /* TagAPIService.swift */,
+				A10001222F2FC2000000000C /* SpotifyPlaybackService.swift */,
+				A10001242F2FC2000000000D /* NFCService.swift */,
+				A10001442F2FC20000000050 /* TagCacheService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10003022F2FC20000000042 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A10001002F2FC20000000001 /* SpotifyConstants.swift */,
+				A10001022F2FC20000000002 /* NFCPayloadParser.swift */,
+				A10001042F2FC20000000003 /* URLSchemeParser.swift */,
+				A10001062F2FC20000000004 /* PKCEHelper.swift */,
+				C10001002F31000000000001 /* Secrets.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A10003032F2FC20000000043 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10001282F2FC2000000000F /* AuthView.swift */,
+				A10001302F2FC20000000010 /* HomeView.swift */,
+				A10001322F2FC20000000011 /* SetupTagView.swift */,
+				A10001342F2FC20000000012 /* NowPlayingView.swift */,
+				A10001362F2FC20000000013 /* DevicePickerView.swift */,
+				A10001402F2FC20000000015 /* TagDiagnosticView.swift */,
+				A10001482F2FC20000000052 /* TagManagementView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10003042F2FC20000000044 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				A10001262F2FC2000000000E /* AppState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		A10002042F2FC20000000022 /* Spotify Poster PlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A10002002F2FC20000000020 /* NFCPayloadParserTests.swift */,
+				A10002022F2FC20000000021 /* URLSchemeParserTests.swift */,
+				A10002302F2FC20000000035 /* KeychainServiceTests.swift */,
+				A10002322F2FC20000000037 /* SpotifyAuthServiceTests.swift */,
+				A10002342F2FC20000000039 /* TagAPIServiceTests.swift */,
+			);
+			path = "Spotify Poster PlayerTests";
+			sourceTree = "<group>";
+		};
+		B10003002F30000000000040 /* ScanWidget */ = {
+			isa = PBXGroup;
+			children = (
+				B10001002F30000000000001 /* ScanWidgetBundle.swift */,
+				B10001022F30000000000002 /* ScanWidget.swift */,
+				B10001042F30000000000003 /* Assets.xcassets */,
+			);
+			path = ScanWidget;
+			sourceTree = "<group>";
+		};
+		B10003032F30000000000043 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B10001062F30000000000004 /* WidgetKit.framework */,
+				B10001082F30000000000005 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -77,15 +296,52 @@
 				902F4DAE2F2FBB5200860773 /* Sources */,
 				902F4DAF2F2FBB5200860773 /* Frameworks */,
 				902F4DB02F2FBB5200860773 /* Resources */,
+				B10004002F30000000000050 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B10002122F30000000000011 /* PBXTargetDependency */,
 			);
 			name = "Spotify Poster Player";
 			productName = "Spotify Poster Player";
 			productReference = 902F4DB22F2FBB5200860773 /* Spotify Poster Player.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A10002062F2FC20000000024 /* Spotify Poster PlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10002142F2FC20000000032 /* Build configuration list for PBXNativeTarget "Spotify Poster PlayerTests" */;
+			buildPhases = (
+				A10002072F2FC20000000025 /* Sources */,
+				A10002082F2FC20000000025 /* Frameworks */,
+				A10002092F2FC20000000026 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10002122F2FC20000000031 /* PBXTargetDependency */,
+			);
+			name = "Spotify Poster PlayerTests";
+			productName = "Spotify Poster PlayerTests";
+			productReference = A10002102F2FC20000000029 /* Spotify Poster PlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B10002002F30000000000020 /* ScanWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10005002F30000000000060 /* Build configuration list for PBXNativeTarget "ScanWidgetExtension" */;
+			buildPhases = (
+				B10003022F30000000000031 /* Sources */,
+				B10003012F30000000000030 /* Frameworks */,
+				B10003042F30000000000032 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScanWidgetExtension;
+			productName = ScanWidgetExtension;
+			productReference = B10001102F30000000000006 /* ScanWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -98,6 +354,13 @@
 				LastUpgradeCheck = 1540;
 				TargetAttributes = {
 					902F4DB12F2FBB5200860773 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					A10002062F2FC20000000024 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 902F4DB12F2FBB5200860773;
+					};
+					B10002002F30000000000020 = {
 						CreatedOnToolsVersion = 15.4;
 					};
 				};
@@ -116,6 +379,8 @@
 			projectRoot = "";
 			targets = (
 				902F4DB12F2FBB5200860773 /* Spotify Poster Player */,
+				A10002062F2FC20000000024 /* Spotify Poster PlayerTests */,
+				B10002002F30000000000020 /* ScanWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -127,10 +392,40 @@
 			files = (
 				902F4DBD2F2FBB5400860773 /* Preview Assets.xcassets in Resources */,
 				902F4DBA2F2FBB5400860773 /* Assets.xcassets in Resources */,
+				C10001032F31000000000002 /* Secrets.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10002092F2FC20000000026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10003042F30000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10001052F30000000000003 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B10004002F30000000000050 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B10001112F30000000000006 /* ScanWidgetExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		902F4DAE2F2FBB5200860773 /* Sources */ = {
@@ -139,10 +434,70 @@
 			files = (
 				902F4DB82F2FBB5200860773 /* ContentView.swift in Sources */,
 				902F4DB62F2FBB5200860773 /* Spotify_Poster_PlayerApp.swift in Sources */,
+				A10001012F2FC20000000001 /* SpotifyConstants.swift in Sources */,
+				A10001032F2FC20000000002 /* NFCPayloadParser.swift in Sources */,
+				A10001052F2FC20000000003 /* URLSchemeParser.swift in Sources */,
+				A10001072F2FC20000000004 /* PKCEHelper.swift in Sources */,
+				A10001092F2FC20000000005 /* SpotifyToken.swift in Sources */,
+				A10001112F2FC20000000006 /* PlayerDevice.swift in Sources */,
+				A10001132F2FC20000000007 /* AlbumInfo.swift in Sources */,
+				A10001152F2FC20000000008 /* TagMapping.swift in Sources */,
+				A10001172F2FC20000000009 /* KeychainService.swift in Sources */,
+				A10001192F2FC2000000000A /* SpotifyAuthService.swift in Sources */,
+				A10001212F2FC2000000000B /* TagAPIService.swift in Sources */,
+				A10001232F2FC2000000000C /* SpotifyPlaybackService.swift in Sources */,
+				A10001252F2FC2000000000D /* NFCService.swift in Sources */,
+				A10001272F2FC2000000000E /* AppState.swift in Sources */,
+				A10001292F2FC2000000000F /* AuthView.swift in Sources */,
+				A10001312F2FC20000000010 /* HomeView.swift in Sources */,
+				A10001332F2FC20000000011 /* SetupTagView.swift in Sources */,
+				A10001352F2FC20000000012 /* NowPlayingView.swift in Sources */,
+				A10001372F2FC20000000013 /* DevicePickerView.swift in Sources */,
+				A10001392F2FC20000000014 /* TagDiagnosticResult.swift in Sources */,
+				A10001412F2FC20000000015 /* TagDiagnosticView.swift in Sources */,
+				A10001432F2FC20000000017 /* NowPlayingInfo.swift in Sources */,
+				A10001452F2FC20000000050 /* TagCacheService.swift in Sources */,
+				A10001472F2FC20000000051 /* PlaylistInfo.swift in Sources */,
+				A10001492F2FC20000000052 /* TagManagementView.swift in Sources */,
+				C10001012F31000000000001 /* Secrets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10002072F2FC20000000025 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10002012F2FC20000000020 /* NFCPayloadParserTests.swift in Sources */,
+				A10002032F2FC20000000021 /* URLSchemeParserTests.swift in Sources */,
+				A10002312F2FC20000000036 /* KeychainServiceTests.swift in Sources */,
+				A10002332F2FC20000000038 /* SpotifyAuthServiceTests.swift in Sources */,
+				A10002352F2FC2000000003A /* TagAPIServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10003022F30000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10001012F30000000000001 /* ScanWidgetBundle.swift in Sources */,
+				B10001032F30000000000002 /* ScanWidget.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10002122F2FC20000000031 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 902F4DB12F2FBB5200860773 /* Spotify Poster Player */;
+			targetProxy = A10002112F2FC20000000030 /* PBXContainerItemProxy */;
+		};
+		B10002122F30000000000011 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B10002002F30000000000020 /* ScanWidgetExtension */;
+			targetProxy = B10002112F30000000000010 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		902F4DBE2F2FBB5400860773 /* Debug */ = {
@@ -269,12 +624,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Spotify Poster Player/Spotify Poster Player.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Spotify Poster Player/Preview Content\"";
 				DEVELOPMENT_TEAM = A2B34TAWM6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Spotify Poster Player/Info.plist";
+				INFOPLIST_KEY_NFCReaderUsageDescription = "This app reads NFC tags on your album posters to play music on Spotify.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -285,7 +643,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -298,12 +656,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Spotify Poster Player/Spotify Poster Player.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Spotify Poster Player/Preview Content\"";
 				DEVELOPMENT_TEAM = A2B34TAWM6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Spotify Poster Player/Info.plist";
+				INFOPLIST_KEY_NFCReaderUsageDescription = "This app reads NFC tags on your album posters to play music on Spotify.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -314,8 +675,102 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A10002152F2FC20000000033 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A2B34TAWM6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spotify Poster Player.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Spotify Poster Player";
+			};
+			name = Debug;
+		};
+		A10002162F2FC20000000034 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A2B34TAWM6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Spotify Poster Player.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Spotify Poster Player";
+			};
+			name = Release;
+		};
+		B10005012F30000000000061 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A2B34TAWM6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScanWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScanWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2.ScanWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B10005022F30000000000062 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A2B34TAWM6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScanWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScanWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jamildellawar.Spotify-Poster-Player-v2.ScanWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -339,6 +794,24 @@
 			buildConfigurations = (
 				902F4DC12F2FBB5400860773 /* Debug */,
 				902F4DC22F2FBB5400860773 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10002142F2FC20000000032 /* Build configuration list for PBXNativeTarget "Spotify Poster PlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10002152F2FC20000000033 /* Debug */,
+				A10002162F2FC20000000034 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10005002F30000000000060 /* Build configuration list for PBXNativeTarget "ScanWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B10005012F30000000000061 /* Debug */,
+				B10005022F30000000000062 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
