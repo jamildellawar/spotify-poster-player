@@ -97,6 +97,13 @@ final class AppState {
                 try? await playbackService.fetchDevices()
                 if playbackService.devices.isEmpty {
                     errorMessage = "No Spotify devices found. Open Spotify on a device first."
+                } else if playbackService.devices.count == 1 {
+                    // Auto-select the only available device
+                    let device = playbackService.devices[0]
+                    playbackService.selectedDeviceID = device.id
+                    try await playbackService.playAlbum(uri: mapping.albumUri, onDeviceID: device.id)
+                    UINotificationFeedbackGenerator().notificationOccurred(.success)
+                    showNowPlaying = true
                 } else {
                     showDevicePicker = true
                 }
